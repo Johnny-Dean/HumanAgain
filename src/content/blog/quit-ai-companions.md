@@ -1,6 +1,8 @@
 ---
 title: "How to Quit AI Companions Without Making It a Moral Panic"
 description: "A practical starting point for stepping back from AI companions without shame spirals, grand declarations, or pretending the attachment was meaningless."
+coverImage: "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21445-001.jpg"
+coverAlt: "Eagle Head, Manchester, Massachusetts (High Tide) by Winslow Homer."
 publishDate: 2026-06-13
 tags:
   - AI companions
